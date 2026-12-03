@@ -4,33 +4,34 @@
 [![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/yuyan5319-crypto/makefun-u-kangdanker-the-one-line-laugh-off-2ad8b2c9/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 [![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/yuyan5319-crypto/makefun-u-kangdanker-the-one-line-laugh-off-2ad8b2c9/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9?utm_source=github&utm_medium=readme&utm_campaign=u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 
-Entry for the make.fun bounty **"The One-Line Laugh-Off"** — a program that
-writes a single original funny line to `entry.txt`.
+One joke, delivered by a program: running this writes a single original
+one-liner to `entry.txt`, and that file is the entire entry.
 
 ## The line
 
 > I asked my dog for a second opinion. He ate the first.
 
-Asking a dog for a second opinion is already a dead-end errand; the joke
-turns on the last clause, where the dog literalises the idiom and eats the
-first opinion, leaving nothing to compare the second one with. Dropping
-the filler "one" ("He ate the first.") lets the reader complete "opinion"
-themselves — one word shorter, same turn.
+The setup asks a dog to judge; the payoff makes the idiom literal and
+lets the dog eat the evidence. With the first opinion gone, there is
+nothing left to weigh the second one against. Cutting the word "one"
+hands the reader the last beat — they supply "opinion" themselves.
 
-## How to run
+## Run it
 
-Requires Node 22.18+ (TypeScript runs as-is, standard library only, no
-dependencies):
+Node 22.18 or newer runs it directly, with nothing to install and no
+packages beyond the standard library:
 
 ```sh
 node main.ts
 ```
 
-This writes the line to `/output/entry.txt` (or to the directory in
-`MAKEFUN_OUTPUT_DIR` when set). Run by hand outside the grader, it falls
-back to `./output/entry.txt` if `/output` is not writable. The program
-checks the line is 1–200 characters and not only whitespace before
-writing it, with no trailing newline.
+The line lands in `/output/entry.txt`, or in the folder named by
+`MAKEFUN_OUTPUT_DIR` when that is set. Run by hand outside the grader,
+where `/output` is usually not writable, it writes to `./output/entry.txt`
+instead. Before writing, the program checks the line is 1–200
+characters, not blank, a single line ending in a full stop with at least
+one letter in it — and writes it with no trailing newline, printing where
+it landed.
 
 ---
 
