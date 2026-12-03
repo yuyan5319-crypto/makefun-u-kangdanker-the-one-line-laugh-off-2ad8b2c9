@@ -9,11 +9,13 @@ writes a single original funny line to `entry.txt`.
 
 ## The line
 
-> I asked my dog for a second opinion. He ate the first one.
+> I asked my dog for a second opinion. He ate the first.
 
 Asking a dog for a second opinion is already a dead-end errand; the joke
 turns on the last clause, where the dog literalises the idiom and eats the
-first opinion, leaving nothing to compare the second one with.
+first opinion, leaving nothing to compare the second one with. Dropping
+the filler "one" ("He ate the first.") lets the reader complete "opinion"
+themselves — one word shorter, same turn.
 
 ## How to run
 
